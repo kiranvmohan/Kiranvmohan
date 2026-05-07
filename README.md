@@ -50,9 +50,9 @@ Here are some of the projects I've built and worked on:
 - **Tech Stack**:  React.js, Node.js,javascript, mongoDB, express, multer , JWT, HTML, CSS.
 - **Description**:A project showcase platform 
 
- ### 💻 [Sunpharmareplica](https://kiranvmohan.github.io/Sun-pharma/)
-- **Tech Stack**: HTML,CSS,Bootstrap.
-- **Description**:A clone site of sun pharmaceuticals  homepage
+ ### 💻 [E-Cart ](https://github.com/kiranvmohan/ekart)
+- **Tech Stack**:React.js,javascript, HTML,CSS,Bootstrap,axios
+- **Description**:Online shopping platform.
 
 ## 🌱 Current Learning Path
 
