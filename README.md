@@ -46,9 +46,9 @@ Here are some of the projects I've built and worked on:
 - **Description**:Community management application for apartment residents.
  
 
-### 💻 [spacexclone](https://kiranvmohan.github.io/projectspacex/)
-- **Tech Stack**: HTML,CSS.
-- **Description**:A proto site of spaceX  homepage
+### 💻 [Project Fair](https://github.com/kiranvmohan/fair)
+- **Tech Stack**:  React.js, Node.js,javascript, mongoDB, express, multer , JWT, HTML, CSS.
+- **Description**:A project showcase platform 
 
  ### 💻 [Sunpharmareplica](https://kiranvmohan.github.io/Sun-pharma/)
 - **Tech Stack**: HTML,CSS,Bootstrap.
