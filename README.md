@@ -56,8 +56,8 @@ Here are some of the projects I've built and worked on:
 
 ## 🌱 Current Learning Path
 
-- 📚 Completing **MEARN Full Stack Development** course at Luminar Techno Labs.
-- 🤖 Exploring **Machine Learning** and **AI** for building intelligent applications.
+- 📚 Completed **MEARN Full Stack Development** course at Luminar Techno Labs.
+- 🤖 Exploring  **AI** and  **MERN** for building intelligent applications.
 - 📈 Learning **cyber security best practices** using platforms like **netcad**, **Google**,**Coursera**.
 
 ---
