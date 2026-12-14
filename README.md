@@ -41,7 +41,7 @@ Hey,This is Kiran ! I'm a passionate Full Stack Software Developer who completed
 
 Here are some of the projects I've built and worked on:
 
-### 📱 [Less-tab EMR](lesstab.netlify.app)
+### 📱 [Less-tab EMR](https://github.com/kiranvmohan/less_tab))
 - **Tech Stack**: React.js,Node.js,axios,mysql,,JWT,HTML,CSS.
 - **Description**:A  booking platform for clinics to manage patients records.
 
