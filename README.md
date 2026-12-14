@@ -66,10 +66,6 @@ Here are some of the projects I've built and worked on:
 
 ---
 
-## 📈 GitHub Stats
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&count_private=true&hide_title=true&hide=prs&theme=radical)
-
 ## 📬 Contact Me
 
 Feel free to reach out for collaborations, project inquiries, or just to connect:
