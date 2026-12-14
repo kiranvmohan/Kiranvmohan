@@ -1,6 +1,6 @@
 # 👨‍💻 Full Stack Software Developer | MEARN Stack 
 
-Hey,This is Kiran ! I'm a passionate Full Stack Software Developer who completed  **MEARN Full Stack Development Course** at **Luminar Techno Labs**. I specialize in **MongoDB**, **Express.js**, **Angular**, **React**, **Node.js**, **CSS**, **HTML**, **Bootstrap**and more....
+Hey,This is Kiran ! I'm a passionate Full Stack Software Developer who completed  **MEARN Full Stack Development Course** at **Luminar Techno Labs**. I specialize in **MongoDB**, **Express.js**, **Angular**, **React**, **Node.js**, **CSS**, **HTML**, **Bootstrap** and more....
 
 ---
 
