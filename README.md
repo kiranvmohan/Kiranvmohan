@@ -41,6 +41,10 @@ Hey,This is Kiran ! I'm a passionate Full Stack Software Developer who completed
 
 Here are some of the projects I've built and worked on:
 
+### 📱 [Less-tab EMR](lesstab.netlify.app)
+- **Tech Stack**: React.js,Node.js,axios,mysql,,JWT,HTML,CSS.
+- **Description**:A  booking platform for clinics to manage patients records.
+
 ### 📱 [Ellora Lives](https://github.com/kiranvmohan/ellorafe)
 - **Tech Stack**: React.js,Node.js,javascript,mongoDB,express,JWT,HTML,CSS.
 - **Description**:Community management application for apartment residents.
